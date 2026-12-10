@@ -1,35 +1,84 @@
-👋 Hello world! I'm Malwina - a Fullstack Developer!
+# Hi, I'm Malwina! 👋
 
-🚀 My journey into programming began during a 7-day marathon with CSS and HTML, where I realized my love for solving problems through creativity! Now, as a Fullstack Developer, I leverage my skills to craft innovative solutions.
+### Junior Software Developer | React • JavaScript • TypeScript • Node.js
 
-🌱 Currently, I'm participating in a Full Stack course, acquiring the skills needed for effective work on the front and back ends of web applications.
+I'm a Full Stack Development bootcamp graduate with a passion for building responsive, user-friendly web applications and solving problems through code.
 
-💻 My main tools include JavaScript, React, CSS3, HTML5. I've already completed modules covering JavaScript, React, CSS3, HTML5, and I'm currently diving into Node.js to broaden my backend knowledge.
+My journey into tech started with a seven-day HTML and CSS coding challenge. What began as curiosity quickly became a passion for creating things, learning new technologies and finding solutions to real problems.
 
-📚 My previous profession was as a personal trainer and nutrition specialist, adding a unique perspective on health and physical well-being to my approach to programming.
+After completing my Full Stack Developer training at **GoIT in 2024**, I've continued developing my skills through personal projects, collaborative development and hands-on learning.
 
-🌟 If you have any questions, ideas, or would like to discuss collaboration, feel free to reach out!
+I'm currently looking for an opportunity to grow as a **Junior Software Developer or Junior Full Stack Developer** in the UK.
 
-Happy coding! 🚀✨
+## 🛠️ Tech Stack
 
-My experience:
+**Frontend:** HTML5, CSS3, JavaScript, React, responsive design
 
-- Group projects:
+**Backend:** Node.js, REST APIs
 
-<a href="https://mariusz-72.github.io/ice-cream-project-group-07/">ICE CREAM PROJECT</a> | <a href="https://github.com/Mariusz-72/ice-cream-project-group-07">REPO</a> | Developer
+**Tools:** Git, GitHub, VS Code, npm, Vite
 
-<a href="https://kglanos.github.io/goit-project-js/">BOOKSHELF</a> | <a href="https://github.com/kglanos/goit-project-js">REPO</a> | Developer
+**Currently developing:** TypeScript, SQL, modern React development and AI-assisted development workflows
 
-- Individual projects:
+## 🚀 Featured Project
 
-**HTML + CSS**
+### My Developer Portfolio
 
-<a href="https://malwina9086.github.io/goit-markup-hw-08/">WEB SITE</a> | <a href="https://github.com/Malwina9086/goit-markup-hw-08">REPO</a>
+[**GitHub Repository**](https://github.com/Malwina9086/mals-portfolio)
 
-**JAVA SCRIPT**
+A personal portfolio built with React, TypeScript and Vite to showcase my projects, technical skills and development journey.
 
-<a href="https://malwina9086.github.io/goit-js-hw-10/">CAT BREEDS SEARCH</a> | <a href="https://github.com/Malwina9086/goit-js-hw-10">REPO</a>
+Features include:
+- Responsive layouts
+- English and Polish language support
+- Light and dark themes
+- Project search and technology filtering
+- Accessible navigation and interactive components
 
-<a href="https://malwina9086.github.io/goit-js-hw-11/">IMAGE FINDER</a> | <a href="https://github.com/Malwina9086/goit-js-hw-11">REPO</a>
+*The portfolio is actively being improved and prepared for public deployment.*
 
-**REACT**
+## 💻 My Projects
+
+### Team Projects
+
+**Ice Cream Website** — Developer
+
+Responsive website developed collaboratively as part of a team project.
+
+[Live Demo](https://mariusz-72.github.io/ice-cream-project-group-07/) | [GitHub Repository](https://github.com/Mariusz-72/ice-cream-project-group-07)
+
+**Bookshelf** — Developer
+
+Collaborative JavaScript project focused on displaying and exploring books. My contribution included work on the book display page.
+
+[Live Demo](https://kglanos.github.io/goit-project-js/) | [GitHub Repository](https://github.com/kglanos/goit-project-js)
+
+### Individual Projects
+
+**Responsive Website** — HTML, CSS
+
+[Live Demo](https://malwina9086.github.io/goit-markup-hw-08/) | [GitHub Repository](https://github.com/Malwina9086/goit-markup-hw-08)
+
+**Cat Breeds Search** — JavaScript
+
+[Live Demo](https://malwina9086.github.io/goit-js-hw-10/) | [GitHub Repository](https://github.com/Malwina9086/goit-js-hw-10)
+
+**Image Finder** — JavaScript
+
+[Live Demo](https://malwina9086.github.io/goit-js-hw-11/) | [GitHub Repository](https://github.com/Malwina9086/goit-js-hw-11)
+
+## 🌱 Beyond Coding
+
+Before moving into software development, I worked in personal training, nutrition and online business.
+
+These experiences helped me develop skills I now bring to software projects: problem-solving, communication, organisation, adaptability and understanding user needs.
+
+I enjoy learning, collaborating and improving solutions through feedback.
+
+## 🤝 Let's Connect
+
+I'm open to junior software development opportunities, collaborative projects and conversations about technology.
+
+Thanks for visiting my GitHub profile!
+
+**From Code to Creation.** 💚💜
