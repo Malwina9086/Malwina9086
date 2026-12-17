@@ -26,6 +26,8 @@ I'm currently looking for an opportunity to grow as a **Junior Software Develope
 
 [**GitHub Repository**](https://github.com/Malwina9086/mals-portfolio)
 
+🌐 **Live Portfolio:** [View my portfolio](https://malwina9086.github.io/mals-portfolio/)
+
 A personal portfolio built with React, TypeScript and Vite to showcase my projects, technical skills and development journey.
 
 Features include:
