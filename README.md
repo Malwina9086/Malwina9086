@@ -37,7 +37,7 @@ Features include:
 - Project search and technology filtering
 - Accessible navigation and interactive components
 
-*The portfolio is actively being improved and prepared for public deployment.*
+*The portfolio is live and continues to evolve as I develop my technical skills and implement new features.*
 
 ## 💻 My Projects
 
